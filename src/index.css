@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Outfit:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "STIX Two Text", serif;
+  --font-display: "Outfit", sans-serif;
+  --font-serif: "STIX Two Text", serif;
+  
+  --color-dc-blue: #002d72;
+  --color-dc-gold: #ffd200;
+  --color-dc-light-blue: #0064a4;
+  --color-dc-dark: #1b1b1b;
+}
+
+@layer base {
+  body {
+    @apply bg-[#fefefe] text-slate-900 font-sans antialiased text-[17px];
+    letter-spacing: -0.01em;
+  }
+}
